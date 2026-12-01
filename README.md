@@ -49,4 +49,5 @@ paper/         code that reproduces figures, and the LaTeX manuscript
 docs/          notes and specs
   convo/       where the work stands; read docs/convo/head.md to pick up (see docs/convo/README.md)
 data/          your data; never committed (see .gitignore)
+AGENTS.md      rules for AI coding assistants; skills in .agents/skills/
 ```
