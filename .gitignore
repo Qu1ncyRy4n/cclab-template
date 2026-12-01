@@ -1,0 +1,41 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# OS and editors
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# output a unit writes beside itself
+out/
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+# data never enters git: raw, participant, and derived files live outside the repo
+data/
+*.edf
+*.mat
+*.dat
+*.h5
+*.hdf5
+*.nwb
+# LaTeX build files
+paper/tex/*.aux
+paper/tex/*.log
+paper/tex/*.out
+paper/tex/*.toc
+paper/tex/*.bbl
+paper/tex/*.blg
+paper/tex/*.fls
+paper/tex/*.fdb_latexmk
+paper/tex/*.synctex.gz
+paper/tex/main.pdf
