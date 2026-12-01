@@ -47,5 +47,6 @@ src/cclab/     shared functions; any POC can `import cclab`
 tests/         tests for src/cclab
 paper/         code that reproduces figures, and the LaTeX manuscript
 docs/          notes and specs
+  convo/       where the work stands; read docs/convo/head.md to pick up (see docs/convo/README.md)
 data/          your data; never committed (see .gitignore)
 ```
